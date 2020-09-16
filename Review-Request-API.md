@@ -1,3 +1,5 @@
+## by [DEnFUrt](https://github.com/DEnFUrt)
+
 Модуль для работы с сущностью review request.
 Во многом повторяет методы для сущности tasks.
 Структура сущности review request в которую нужно передать в метод createRevReq параметром data.
