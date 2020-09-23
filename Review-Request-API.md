@@ -44,7 +44,7 @@ taskApi.getTask(id).then((res) => {
 ```javascript
 items: [
       {
-        **id: "task-item-kf5axky7"**
+        **id: "basic_p1"**
      ...}
 ```
 `{score: 20, comment: "Well done!"} `-  самооценка и комментарий студента
