@@ -103,7 +103,7 @@ _Примечание: редактировать и удалять review reque
 
    **статус: DISPUTED**
 
-     ` действие: EDIT_REVIEW -  roles: supervisor, author, student`
+     ` действие: EDIT_REVIEW -  roles: author, student`
 
       `действие: DISPUTED_TO_ACCEPTED -  roles: supervisor, author, student, systems `
 
